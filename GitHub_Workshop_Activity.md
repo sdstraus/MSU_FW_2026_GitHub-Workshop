@@ -16,22 +16,27 @@ To start, be careful not to make changes on the same line -- this can introduce 
 
 **Question 1.** Would you rather be a house fly or an earthworm for a day, and why?
 
-*Answer:*
+*Answer:* fly :)
 
 **Question 2.** Let's pretend that all foods exist a scale of soup -------> salad based on wetness. What is the last food on that scale that is still a soup but not yet a salad?
 
-*Answer:* 
+*Answer:* No. It is not layered
 
 **Question 3.** If you had to sing an entire song without looking up the lyrics, which would you choose?
 
-*Answer:*
+*Answer:* I would never do that to anyone tbh
 
 **Question 4.** Which fictional ecosystem would you study if you could? E.g., the sand dunes of Arrakis, the Misty Mountains of Middle Earth.
 
-*Answer:*
+*Answer:* Forest on Endor
 
 **Question 5.** What is your favorite place in Michigan?
+<<<<<<< HEAD
 
+
+=======
+Leland
+>>>>>>> d1ef15809d4099dd4a64e266ef3db08861d1da6d
 **Other resources**
 
 -   [Happy git with R](https://happygitwithr.com/)
